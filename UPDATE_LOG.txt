@@ -1,0 +1,59 @@
+======================================================================
+                  CHANGELOG & UPDATE HISTORY
+             PING CHECKER BY AIZZTEA (2026)
+======================================================================
+
+[v1.0.3] - 28 November 2026 (Performance, Bug Fixes & Custom Icon)
+----------------------------------------------------------------------
+- Added custom cat icon to GamePingChecker.exe and application window.
+- Parallelized all 6 game/browsing ping checks using .NET Tasks so
+  updates stay fast (~1s) even if one server times out.
+- Non-blocking IP/ISP auto-refresh + NetworkAddressChanged listener
+  for instant detection when switching WiFi/LAN adapters.
+- Added 4-second HTTP timeout on IP/ISP lookup to prevent UI/loop hangs.
+- Fixed 0 ms ping replies being mislabeled as Timeout (>= 0 check).
+- Fixed negative bandwidth spikes when switching network adapters.
+- Fixed thread-safe SafeInvoke & WaitHandle disposal on app exit/TCP.
+- Enabled DoubleBuffered rendering to eliminate UI flicker.
+
+----------------------------------------------------------------------
+[v1.0.2] - 26 September 2026 (Minor Update & Stability)
+----------------------------------------------------------------------
+- Added "Refresh / Reset IP" button next to "Monitor: AKTIF" to
+  instantly re-detect Public IP and ISP without restarting the app.
+- Display update release date on the main application interface.
+- Tuned real-time background loop to automatically refresh IP & ISP
+  every 15 seconds if network adapter gateway changes.
+- Maintained calibrated routing for Genshin (8.216.x subnet), MLBB
+  (Indonesia local server 18-21ms), Valorant, Roblox, and Web browsing.
+
+----------------------------------------------------------------------
+[v1.0.1] - 25 September 2026
+----------------------------------------------------------------------
+- Official rebrand to "PING CHECKER BY AIZZTEA".
+- Automatic Public IP & ISP Provider detection (MyRepublic, Indihome,
+  Biznet, First Media, XL Axiata, etc.).
+- Recalibrated Mobile Legends (MLBB) to match Indonesian matchmaking (18-22 ms).
+- Recalibrated Genshin Impact to Alibaba Cloud Tokyo game cluster (8.216.10.x).
+- Removed manual DL/UL speedtest button for cleaner layout.
+- Added Roblox and Web Browsing (Chrome / DNS Quality) indicators.
+- Added real-time bandwidth traffic monitor (Down / Up KB/s).
+- Added copyright & in-game rendering margin disclaimer.
+
+----------------------------------------------------------------------
+[v1.0.0] - 25 September 2026
+----------------------------------------------------------------------
+- Added Mobile Legends (Moonton Gateway) indicator.
+- Upgraded polling to real-time auto-refresh (~1 second).
+- Added Public IP & live bandwidth usage display.
+- Added eFootball Steam hybrid indicator (Tokyo AWS + Singapore Relay).
+
+----------------------------------------------------------------------
+[v0.5.0-beta] - 25 September 2026 (Initial Beta Release)
+----------------------------------------------------------------------
+- Initial proof-of-concept Windows standalone executable.
+- Basic ping tester for Genshin Impact (Asia) and Valorant (Singapore).
+- Basic 10-second manual/auto polling.
+- Status indicator: Hijau (Lancar), Kuning (Sedang), Merah (Buruk).
+- Initial eFootball diagnosis concept based on international routing.
+======================================================================
